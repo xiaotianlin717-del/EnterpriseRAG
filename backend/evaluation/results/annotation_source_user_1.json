@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_id": "5",
+    "document_id": "3",
+    "chunk_index": 0,
+    "filename": "requirements.txt",
+    "char_count": 785,
+    "content": "accelerate==1.16.0\naiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiohttp-retry==2.9.1\naiosignal==1.4.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanyio==4.16.0\nargon2-cffi==25.1.0\nargon2-cffi-bindings==26.2.0\nattrs==26.1.0\nbcrypt==5.1.0\nbuild==1.6.1\ncertifi==2026.11.20\ncffi==2.1.1\ncharset-normalizer==3.5.3\nchromadb==1.5.9\nclick==8.5.1\ncloudpickle==3.1.3\ncolorama==0.4.6\ncryptography==51.0.1\ndatasets==5.2.0\ndill==0.4.1\ndnspython==2.9.2\ndurationpy==0.12\necdsa==0.19.2\nemail-validator==2.4.0\nfastapi==0.168.0\nfilelock==4.5.3\nFlagEmbedding==1.4.2\nflatbuffers==26.12.11\nfrozenlist==1.8.0\nfsspec==2026.9.0\ngoogleapis-common-protos==1.76.0\ngrpcio==1.86.0\nh11==0.16.0\nhf-xet==1.8.2\nhttpcore==1.0.9\nhttpcore2==2.18.1\nhttptools==0.9.0\nhttpx==0.29.0\nhttpx2==2.18.1\nhuggingface_hub==2.7.0\nidna==3.22"
+  },
+  {
+    "chunk_id": "6",
+    "document_id": "3",
+    "chunk_index": 1,
+    "filename": "requirements.txt",
+    "char_count": 787,
+    "content": "o==1.86.0\nh11==0.16.0\nhf-xet==1.8.2\nhttpcore==1.0.9\nhttpcore2==2.18.1\nhttptools==0.9.0\nhttpx==0.29.0\nhttpx2==2.18.1\nhuggingface_hub==2.7.0\nidna==3.22\nimportlib_resources==7.1.0\niniconfig==2.3.1\nir_datasets==0.6.3\njieba==0.42.1\nJinja2==3.1.6\njiter==0.19.0\njoblib==1.6.0\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\nkernels==0.19.1\nkubernetes==37.0.3\nlxml==6.2.1\nlz4==4.4.5\nmarkdown-it-py==4.3.0\nMarkupSafe==3.0.4\nmdurl==0.1.2\nmmh3==5.3.2\nmpmath==1.3.0\nmultidict==7.2.1\nmultiprocess==0.70.19\nnarwhals==2.31.0\nnetworkx==3.7\nnumpy==2.5.5\noauthlib==4.0.1\nonnxruntime==1.32.0\nopenai==3.68.0\nopentelemetry-api==1.46.1\nopentelemetry-exporter-otlp-common==0.67b1\nopentelemetry-exporter-otlp-proto-common==1.46.1\nopentelemetry-exporter-otlp-proto-grpc==1.46.1\nopentelemetry-proto==1.46.1"
+  },
+  {
+    "chunk_id": "7",
+    "document_id": "3",
+    "chunk_index": 2,
+    "filename": "requirements.txt",
+    "char_count": 791,
+    "content": "orter-otlp-common==0.67b1\nopentelemetry-exporter-otlp-proto-common==1.46.1\nopentelemetry-exporter-otlp-proto-grpc==1.46.1\nopentelemetry-proto==1.46.1\nopentelemetry-sdk==1.46.1\nopentelemetry-semantic-conventions==0.67b1\norjson==3.13.0\noverrides==7.7.0\npackaging==26.4\npandas==3.1.2\npeft==0.22.0\npluggy==1.7.0\npropcache==0.5.4\nprotobuf==7.37.0\npsutil==7.2.2\npwdlib==0.4.2\npyarrow==26.0.1\npyasn1==0.6.5\npybase64==1.5.3\npycparser==3.12\npydantic==2.14.4\npydantic-settings==2.16.4\npydantic_core==2.50.5\nPygments==2.21.0\npymupdf==2.2\npymupdf4llm==2.2\npymupdf_layout==2.2\nPyPika==0.51.1\npyproject_hooks==1.3.3\npytest==9.2.0\npython-dateutil==4.0.0\npython-docx==1.2.0\npython-dotenv==1.2.4\npython-jose==3.5.0\npython-multipart==0.0.34\nPyYAML==6.0.4\nrank-bm25==0.2.2\nreferencing==0.37.0\nregex==2026.12.10"
+  },
+  {
+    "chunk_id": "8",
+    "document_id": "3",
+    "chunk_index": 3,
+    "filename": "requirements.txt",
+    "char_count": 792,
+    "content": "hon-docx==1.2.0\npython-dotenv==1.2.4\npython-jose==3.5.0\npython-multipart==0.0.34\nPyYAML==6.0.4\nrank-bm25==0.2.2\nreferencing==0.37.0\nregex==2026.12.10\nrequests==2.34.2\nrequests-oauthlib==2.0.0\nrich==15.0.0\nrpds-py==2026.9.1\nrsa==4.9.1\nruff==0.17.7\nsafetensors==0.8.0\nscikit-learn==1.10.0\nscipy==1.18.1\nsentence-transformers==6.3.0\nsentencepiece==0.2.3\nsetuptools==84.2.1\nshellingham==1.5.4\nsix==1.17.0\nsniffio==1.3.1\nSQLAlchemy==2.1.10\nstarlette==1.10.0\nsympy==1.14.0\ntabulate==0.10.0\ntenacity==9.2.1\nthreadpoolctl==3.8.0\ntokenizers==0.23.3\ntomlkit==0.15.3\ntorch==2.15.0\ntqdm==4.70.1\ntransformers==5.27.1\ntruststore==0.10.5\ntyper==0.29.3\ntyping-inspection==0.4.5\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.0\nuvicorn==0.56.0\nwatchfiles==1.3.0\nwebsocket-client==1.9.2\nwebsockets==17.4"
+  },
+  {
+    "chunk_id": "9",
+    "document_id": "3",
+    "chunk_index": 4,
+    "filename": "requirements.txt",
+    "char_count": 176,
+    "content": "-inspection==0.4.5\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.0\nuvicorn==0.56.0\nwatchfiles==1.3.0\nwebsocket-client==1.9.2\nwebsockets==17.4\nxxhash==4.1.0\nyarl==1.25.1"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "dataset_version": "1.0.0",
+  "chunking": {
+    "chunk_size": 200,
+    "chunk_overlap": 40,
+    "splitter": "RecursiveCharacterTextSplitter"
+  },
+  "documents": [
+    "DOC01",
+    "DOC02",
+    "DOC03",
+    "DOC04",
+    "DOC05",
+    "DOC06"
+  ],
+  "chunk_count": 15,
+  "chunks_per_doc": {
+    "DOC01": 4,
+    "DOC02": 2,
+    "DOC03": 2,
+    "DOC04": 2,
+    "DOC05": 3,
+    "DOC06": 2
+  },
+  "query_count": 30,
+  "category_counts": {
+    "ambiguous": 2,
+    "factual": 12,
+    "long_document": 2,
+    "multi_document": 3,
+    "multi_keyword": 3,
+    "multi_turn": 2,
+    "no_answer": 2,
+    "semantic": 4
+  },
+  "split_counts": {
+    "dev": 20,
+    "test": 10
+  },
+  "answerable_count": 28,
+  "generated_by": "golden_dataset/build_dataset.py"
+}

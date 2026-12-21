@@ -1,0 +1,15 @@
+.git
+.venv
+.venv-openvino
+**/__pycache__
+**/*.pyc
+node_modules
+models
+data
+dist
+backend/evaluation/performance_results
+*.zip
+*.log
+*.tmp
+docs
+tests

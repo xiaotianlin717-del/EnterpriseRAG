@@ -5,6 +5,8 @@ __pycache__/
 # Virtual Environment
 .venv/
 venv/
+.venv-openvino/
+.venv*/
 
 # Environment Variables
 .env
@@ -26,3 +28,75 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Node / frontend build output
+node_modules/
+frontend/dist/
+
+# ==============================
+# EnterpriseRAG Safety Rules
+# ==============================
+
+# Local models and Hugging Face cache
+models/
+
+# Local databases and uploaded data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Benchmark runtime outputs
+backend/evaluation/performance_results/
+
+# Historical patches and backups
+*.bak
+*.bak_*
+*.backup
+*.security-backup
+*.zip
+*.7z
+*.rar
+*.patch
+*.ps1
+
+# Historical task notes
+README_TASK*.md
+
+# Temporary logs and local audit dumps
+kernel.errors.txt
+enterprise_rag_audit_bundle.txt
+*_audit.txt
+*_source.txt
+
+# Temporary extracted patch directories
+_query_rewrite_stage2/
+_query_rewrite_stage2_fixed/
+
+# 一次性开发产物（不进入发布仓库）
+apply_task*_patch.py
+probe.py
+test_reranker_standalone.py
+query_rewrite_audit_clean.txt
+reranker_review.txt
+task6_performance_supplement.txt
+RAG优化阶段资料.txt
+V2补充资料.txt
+前后端对接资料.txt
+EnterpriseRAG_*.ps1
+
+# 根目录独立的 package 文件（前端由 frontend/ 维护）
+/package.json
+/package-lock.json
+
+# 浏览器保存的页面资源（开发参考，不进入仓库）
+frontend/src/views/ChatView_files/
+
+# IDE/工具生成的备份
+*.task8_backup_*
+*.luid-backup
+
+# Local generated files
+*.tmp
+*.temp
+*.pyc
