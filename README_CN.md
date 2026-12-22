@@ -14,6 +14,32 @@
 - **可观测**：GPU Engine / GPU Memory / CPU / 进程树 RSS 监控（LUID + PID 过滤）
 - **可量化评估**：Golden Dataset + 检索质量（Recall/MRR/NDCG）+ 生成质量（上下文/引用/弃答）
 
+## 运行截图
+
+| 登录 | 注册 |
+|---|---|
+| ![登录](docs/screenshots/01-login.png) | ![注册](docs/screenshots/02-register.png) |
+
+**工作台**
+
+![工作台](docs/screenshots/03-dashboard.png)
+
+**文档管理**
+
+![文档管理](docs/screenshots/04-documents.png)
+
+**智能问答（含引用来源）**
+
+| 多轮对话 | 引用来源展开 |
+|---|---|
+| ![智能问答](docs/screenshots/05-chat.png) | ![引用来源](docs/screenshots/06-chat-sources.png) |
+
+**API 文档（Swagger UI）**
+
+![API 文档](docs/screenshots/07-api-docs.png)
+
+> 截图为本地实际运行系统（FastAPI 后端 + Vite/Vue 3 前端）生成，演示账号 `demo`，对话内容为示例数据。
+
 ## 技术栈
 
 | 层 | 技术 |
