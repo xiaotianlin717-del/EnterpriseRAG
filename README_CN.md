@@ -116,6 +116,7 @@ EnterpriseRAG/
 - 安全：`docs/security/*`
 - 部署：`docs/deployment/deployment_guide.md`
 - 架构：`docs/architecture/system-overview.md`
+- 实战文章（CSDN 版，含运行截图）：`docs/article/csdn_enterprise_rag.md`
 
 ## 许可证说明
 
